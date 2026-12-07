@@ -83,7 +83,7 @@ My research explores post-hoc explainability techniques for generative 3D medica
 I'm interested in collaborating on AI engineering, applied machine learning research, and projects involving LLMs and multimodal AI.
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ArifAhmed">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/ahmed-madani-arif-22083a21a/">LinkedIn</a>
   &nbsp; · &nbsp;
   <a href="https://github.com/midouarif">GitHub</a>
 </p>
